@@ -1,0 +1,97 @@
+---
+title: "Painting Preparation in Vancouver: A Practical Guide"
+author: "Avenor Painting and Renovation"
+format:
+  html:
+    toc: true
+    number-sections: true
+execute:
+  echo: true
+---
+
+Good paint work starts long before the first coat. In Vancouver's damp coastal climate, preparation decides whether a finish bonds, levels, and lasts, or whether it peels, flashes, and shows every patch underneath. This Quarto document sets out a practical preparation workflow for interior and exterior projects, with a small reproducible estimator for paint quantities.
+
+## 1. Inspect before you buy paint
+
+Walk the space in daylight and again under artificial light. Note water stains, cracked caulking, loose or glossy paint, mildew, rust bleed, and dents that catch raking light. Probe soft wood with a screwdriver; if it sinks in, repair or replace the piece before coating it. Check whether the cause of any stain or peeling has been fixed, because primer will not stop an active leak.
+
+Record the substrate for each surface: drywall, plaster, wood, metal, stucco, or previously painted masonry. The substrate, not the colour, determines the cleaner, filler, primer, and topcoat system.
+
+## 2. Clean, degrease, and let it dry
+
+- Interior walls: vacuum dust from corners, wash kitchen and bathroom walls with a degreasing cleaner, rinse, and allow them to dry fully.
+- Exterior siding: pressure washing removes dirt, chalk, and loose material. Keep the nozzle moving, work from the bottom up when washing and top down when rinsing, and avoid forcing water behind siding or into window joints.
+- Mildew: treat affected areas with an appropriate cleaner, rinse well, and correct the moisture or ventilation problem that fed it.
+
+Painting over a damp surface traps moisture and weakens adhesion. After washing, give exterior surfaces dry weather and time before priming, and follow the coating manufacturer's moisture and temperature limits.
+
+## 3. Repair and sand
+
+Scrape loose paint back to a sound edge, then feather-sand the transition so it does not telegraph through the new finish. Fill nail holes and small dents, let filler dry completely, sand flush, and remove dust with a vacuum and a lightly damp cloth. Re-caulk gaps at trim and siding joints with a paintable exterior or interior caulk as appropriate, tooling the bead smooth.
+
+Glossy surfaces need scuff-sanding or a bonding primer so the new coat can grip. Bare wood, patched drywall, and stained areas each need their own primer: a stain-blocking primer over water or smoke stains, a drywall primer over new board and patches, and a suitable wood primer over bare exterior wood.
+
+## 4. Mask and protect
+
+Cover floors, counters, and fixtures, and mask edges where a crisp line matters. Remove outlet and switch covers, hardware, and anything that can be taken off rather than painted around. Good masking is faster than cleaning drips, and it keeps dust from sanding out of finished rooms.
+
+## 5. Primer and topcoats
+
+Primer is not optional on bare, patched, stained, or glossy surfaces. Apply it evenly, let it dry for the full recoat time on the label, and lightly sand nibs before the first finish coat. Two finish coats generally give better colour depth, sheen uniformity, and washability than one heavy coat, which is prone to runs and slow curing.
+
+For floors and other hard-wearing surfaces, epoxy coatings demand especially careful preparation: the surface must be clean, sound, profiled as the manufacturer directs, and free of oil or curing compounds that block adhesion. Mix only what can be applied within the product's working time.
+
+## 6. A small paint estimator
+
+Coverage varies with texture, porosity, colour change, and application method, so treat any estimate as a starting point and confirm it against the product label. The Python chunk below estimates litres for a room, deducting openings and allowing for two coats.
+
+```{python}
+import math
+
+def estimate_litres(wall_area_m2, openings_m2=0, coats=2,
+                    coverage_m2_per_litre=10, waste=0.10):
+    paintable = max(wall_area_m2 - openings_m2, 0)
+    litres = paintable * coats / coverage_m2_per_litre
+    return math.ceil(litres * (1 + waste) * 2) / 2
+
+# Example: 42 m2 of wall, 6 m2 of doors and windows, two coats
+print(f"Estimated paint needed: {estimate_litres(42, 6)} litres")
+```
+
+Buying all cans for a room at once, and boxing them together, helps avoid slight colour variation between batches. Keep a labelled touch-up container with the room name, product, colour, and sheen.
+
+## 7. Timing and curing
+
+Dry to the touch is not the same as cured. Respect recoat windows, ventilate interior work, and keep exterior work within the temperature and humidity range on the label. Avoid painting in direct hot sun, which can skin the surface before it levels, and stop early enough in the day that dew does not settle on fresh exterior paint.
+
+## About Avenor Painting and Renovation
+
+Avenor Painting and Renovation serves Vancouver and nearby communities, in business since 2021. Its work includes careful surface preparation, epoxy coatings, and pressure washing, and it can be contacted 24/7.
+
+- Address: #250-997 Seymour St, Vancouver, BC V6B 3M1
+- Phone: 778-792-6646
+- Email: avenorpainting@gmail.com
+- Website: [Avenor Painting and Renovation](https://www.avenorpainting.ca/)
+- Map: [Find Avenor Painting on Google Maps](https://www.google.com/maps/search/?api=1&query=Avenor+Painting%2C+997+Seymour+St%2C+Vancouver%2C+BC)
+
+### Service areas and painting services
+
+- [Vancouver West Side interior painters](https://www.avenorpainting.ca/vancouver-west-side-interior-painters)
+- [Vancouver West Side exterior painters](https://www.avenorpainting.ca/vancouver-west-side-exterior-painters)
+- [East Vancouver exterior painters](https://www.avenorpainting.ca/east-vancouver-exterior-painters)
+- [Downtown Vancouver painters](https://www.avenorpainting.ca/downtown-vancouver-painters)
+- [New Westminster interior painters](https://www.avenorpainting.ca/new-westminster-interior-painters)
+- [New Westminster exterior painter](https://www.avenorpainting.ca/new-westminster-exterior-painter)
+- [Burnaby exterior painters](https://www.avenorpainting.ca/burnaby-exterior-painters)
+- [Richmond interior painting](https://www.avenorpainting.ca/richmond-interior-painting)
+- [Exterior painting in Delta](https://www.avenorpainting.ca/exterior-painting-delta)
+
+### Follow Avenor Painting
+
+- [Instagram](https://www.instagram.com/avenorpainting/)
+- [LinkedIn](https://www.linkedin.com/in/avenor-painting-62961644a/)
+- [Pinterest](https://ca.pinterest.com/avenorpainting/)
+- [X](https://x.com/avenorpainting)
+- [YouTube](https://www.youtube.com/@avenorpainting)
+- [Nextdoor](https://ca.nextdoor.com/page/avenor-painting-vancouver-bc/)
+- [Free exterior painting event for Vancouver homeowners](https://discover.events.com/online/e/business/free-exterior-painting-vancouver-homeowners-online-458423570)
